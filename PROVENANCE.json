@@ -1,0 +1,609 @@
+[
+  {
+    "file": "si-apple.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Apple",
+    "reference": "https://www.apple.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-axios.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Axios",
+    "reference": "https://github.com/axios/axios-docs/blob/ba35d67160f94419c1b0292831cd1a4b378adb42/assets/logo.svg",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-cursor.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Cursor",
+    "reference": "https://cursor.com/brand",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-databricks.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Databricks",
+    "reference": "https://www.databricks.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://brand.databricks.com/Styleguide/Guide/"
+  },
+  {
+    "file": "si-deepl.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "DeepL",
+    "reference": "https://www.deepl.com/press.html",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-deepseek.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "DeepSeek",
+    "reference": "https://www.deepseek.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-elevenlabs.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "ElevenLabs",
+    "reference": "https://elevenlabs.io/brand",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://elevenlabs.io/brand"
+  },
+  {
+    "file": "si-figma.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Figma",
+    "reference": "https://www.figma.com/using-the-figma-brand/",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://www.figma.com/using-the-figma-brand/"
+  },
+  {
+    "file": "si-github.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "GitHub",
+    "reference": "https://github.com/logos",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://github.com/logos"
+  },
+  {
+    "file": "si-googlecloud.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Google Cloud",
+    "reference": "https://cloud.google.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-ieee.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "IEEE",
+    "reference": "https://brand-experience.ieee.org/templates-tools-resources/resources/master-brand-and-logos/",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://brand-experience.ieee.org/guidelines/brand-identity/"
+  },
+  {
+    "file": "si-infoq.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "InfoQ",
+    "reference": "https://www.infoq.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-langchain.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "LangChain",
+    "reference": "https://www.langchain.com/langchain",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-lmstudio.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "LM Studio",
+    "reference": "https://files.lmstudio.ai/lmstudio_icon2.svg",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-minimax.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "MiniMax",
+    "reference": "https://github.com/MiniMax-AI/MiniMax-01/blob/57cf223b177e99636c7711a0f179e9fdc9c38e8a/figures/minimax.svg",
+    "license": {
+      "type": "custom",
+      "url": "https://github.com/simple-icons/simple-icons/pull/13982#issuecomment-3531627803"
+    },
+    "guidelines": null
+  },
+  {
+    "file": "si-moonshotai.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Moonshot AI",
+    "reference": "https://www.moonshot.cn",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-ollama.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Ollama",
+    "reference": "https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-openrouter.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "OpenRouter",
+    "reference": "https://openrouter.ai",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-perplexity.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Perplexity",
+    "reference": "https://www.perplexity.ai",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-qwen.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "QWen",
+    "reference": "https://qwen.ai",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-replicate.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Replicate",
+    "reference": "https://replicate.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-replit.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Replit",
+    "reference": "https://repl.it",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-snowflake.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Snowflake",
+    "reference": "https://www.snowflake.com/brand-guidelines/",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://www.snowflake.com/brand-guidelines/"
+  },
+  {
+    "file": "si-suno.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Suno",
+    "reference": "https://suno.com",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-theregister.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "The Register",
+    "reference": "https://www.theregister.co.uk",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "si-vercel.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Vercel",
+    "reference": "https://vercel.com/geist/brands",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": "https://vercel.com/geist/brands"
+  },
+  {
+    "file": "si-zdotai.svg",
+    "source": "Simple Icons 16.36.0",
+    "brand": "Z.ai",
+    "reference": "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    "license": "CC0-1.0 (collection default)",
+    "guidelines": null
+  },
+  {
+    "file": "source-ahead-of-ai.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://substackcdn.com/image/fetch/$s_!H1CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F342e39ec-514c-4b4d-8a76-6acf0cbd8248%2Ffavicon.ico"
+  },
+  {
+    "file": "source-ai-news.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://www.artificialintelligence-news.com/wp-content/uploads/2020/09/cropped-ai-icon-32x32.png"
+  },
+  {
+    "file": "source-nl-ai-coalitie.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://aic4nl.nl/wp-content/uploads/2024/12/cropped-aic4nl-logo-v0.5-32x32.png"
+  },
+  {
+    "file": "source-aleph-alpha.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://aleph-alpha.com/favicon-96x96.png"
+  },
+  {
+    "file": "source-arc.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://storage.ghost.io/c/28/54/2854d6f9-e89b-45f1-9aa3-f33676f42daf/content/images/size/w256h256/2023/03/icons8-robot-208--1--1.png"
+  },
+  {
+    "file": "source-cmu-ml.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://blog.ml.cmu.edu/wp-content/uploads/2018/06/favicon-80x80.png"
+  },
+  {
+    "file": "source-cohere.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://cohere.com/apple-touch-icon.png"
+  },
+  {
+    "file": "source-computable.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://www.computable.nl/wp-content/uploads/2023/06/cropped-favicon-55x55.png"
+  },
+  {
+    "file": "source-cwi.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://www.cwi.nl/static/images/favicon.svg"
+  },
+  {
+    "file": "source-epoch.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://epoch.ai/favicon.svg"
+  },
+  {
+    "file": "source-eu-digital.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://digital-strategy.ec.europa.eu/themes/custom/cnt_theme/images/favicons/ec/favicon.svg"
+  },
+  {
+    "file": "source-ibestuur.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://ibestuur.nl/favicons/ibestuur/favicon-32x32.png"
+  },
+  {
+    "file": "source-interconnects.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://substackcdn.com/image/fetch/$s_!NNek!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f0da424-dc5e-43bf-ae0d-56b947e43c23%2Ffavicon.ico"
+  },
+  {
+    "file": "source-lovable.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://lovable.dev/favicon.ico"
+  },
+  {
+    "file": "source-marketingfacts.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://www.marketingfacts.nl/wp-content/themes/webtailor/dist/img/favicon/safari-pinned-tab.svg"
+  },
+  {
+    "file": "source-pika.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://pika.art/icon.svg?icon.3bty87qirfeg8.svg"
+  },
+  {
+    "file": "source-techpolicy-press.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://cdn.sanity.io/images/3tzzh18d/production/9a2224d300c1699fc1b87235aac36318e2c76cec-867x867.png"
+  },
+  {
+    "file": "source-tech-eu.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://tech.eu/v8/favicon-32x32.png"
+  },
+  {
+    "file": "source-tldr-ai.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://tldr.tech/favicon-kf.svg"
+  },
+  {
+    "file": "source-tno.png",
+    "source": "Site-icoon van de bron; met behoud van transparantie zwart gemaakt",
+    "reference": "https://www.tno.nl/nl/apple-touch-icon.png"
+  },
+  {
+    "file": "si-legacy-adobe.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/adobe.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "si-legacy-amazon.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/amazon.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "si-legacy-canva.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/canva.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "si-legacy-engadget.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/engadget.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "si-legacy-ibm.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/ibm.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "si-legacy-microsoft.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/microsoft.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "si-legacy-microsoftazure.svg",
+    "source": "Simple Icons 11.15.0",
+    "reference": "https://github.com/simple-icons/simple-icons/tree/11.15.0/icons/microsoftazure.svg",
+    "license": "CC0-1.0 (collection default)"
+  },
+  {
+    "file": "reviewed-404-media.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w256h256/format/png/2023/08/favicon-3.svg",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-ai2.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://allenai.org/favicon.ico",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-ai-business.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://aibusiness.com/favicon.ico",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-cnbc-tech.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://fm.cnbc.com/applications/cnbc.com/resources/img/CNBC_LOGO_FAVICON_1C_KO_RGB.ico",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-comfy.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://substackcdn.com/image/fetch/$s_!1UL3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa818d99a-56bb-47b9-a144-434ed0417e7e%2Ffavicon.ico",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-emerce.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://www.emerce.nl/content/themes/e-2018/assets/favicon/apple-touch-icon.png",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-groq.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://groq.com/favicon.ico",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-nist.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://www.nist.gov/themes/custom/nist_www/favicon.ico",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-nos.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://static.nos.nl/img/favicon/favicon-32x32.png",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-nrc.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://assets.nrc.nl/static/front/icons/favicon.ico",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-rathenau.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://www.rathenau.nl/themes/custom/rathenau/images/favicon/favicon-96x96.png",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-reuters.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://www.reuters.com/apple-touch-icon.png",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-techradar.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://www.techradar.com/apple-touch-icon.png",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-the-batch.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://www.deeplearning.ai/favicon.ico",
+    "method": "alpha"
+  },
+  {
+    "file": "reviewed-aisi-uk.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6851b4a9c117f83c4217e827_AISI%20icon%2032.png",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-xai.png",
+    "source": "Bronwebsite, icoon naar zwart en transparant omgezet",
+    "reference": "https://x.ai/favicon.ico",
+    "method": "randkleur verwijderd; controleren"
+  },
+  {
+    "file": "reviewed-agconnect.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.agconnect.nl/favicons/agconnect/favicon-32x32.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-ai21.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.ai21.com/wp-content/uploads/2026/01/favicon-75x75.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-ap.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://apnews.com/apple-touch-icon.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-bair.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://bair.berkeley.edu/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-bits-of-freedom.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.bitsoffreedom.nl/wp-content/themes/bitsoffreedom/assets/images/favicon/apple-touch-icon-57x57.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-black-forest.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://bfl.ai/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-bloomberg-ai.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.bloomberg.com/favicon-black.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-bright.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://next.cdn.pxr.nl/images/br/favicon/favicon.svg",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-dutch-it-channel.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.dutchitchannel.nl/favicon_dic/apple-touch-icon.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-dutch-it-leaders.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.dutchitleaders.nl/favicon_dil/apple-touch-icon.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-fal.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w256h256/2024/09/Fal-Branding-2024--1-.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-ideogram.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://ideogram.ai/favicon.ico?v=new-brand-20261020",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-itdaily.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://itdaily.be/wp-content/uploads/cropped-admin-ajax-32x32.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-last-week-in-ai.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://substackcdn.com/image/fetch/$s_!R6jD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1a029de7-67e5-4bd0-89a1-3b0d593ff215%2Ffavicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-midjourney.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://updates.midjourney.com/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-mit-news.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://news.mit.edu/themes/mit/assets/img/favicon/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-runway.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-semafor-tech.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.semafor.com/apple-touch-icon.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-sifted.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://sifted.eu/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-stanford-hai.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://hai.stanford.edu/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-techpulse.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://cdn.techpulse.be/2023/04/I0wJm04k-eox0WQ4Z-4mWDKy8W-tp-favicon-2-152x152.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-gradient.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://thegradient.pub/content/images/size/w256h256/2018/02/icon.png",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-the-rundown.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.therundown.ai/favicon.ico?favicon.3j7bv152q5_5l.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-understanding-ai.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://substackcdn.com/image/fetch/$s_!Eh5v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80f04690-7ee3-44ef-a00d-1da793bac57e%2Ffavicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  },
+  {
+    "file": "reviewed-unite-ai.png",
+    "source": "Bronwebsite, naar zwart en transparant omgezet",
+    "reference": "https://www.unite.ai/favicon.ico",
+    "method": "achtergrond verwijderd; beeldmerk visueel gecontroleerd"
+  }
+]
