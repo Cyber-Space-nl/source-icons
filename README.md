@@ -4,10 +4,10 @@
 
 ## Use the edge CDN
 
-Add this one script tag to your page. It loads the matching CSS and font from the jsDelivr edge CDN:
+Add this one script tag to your page. It automatically loads the matching CSS and preloads the font from the jsDelivr edge CDN. No local downloads are required:
 
 ```html
-<script defer src="https://cdn.jsdelivr.net/gh/Cyber-Space-nl/source-icons@v1.0.0/dist/source-icons.js"></script>
+<script defer src="https://cdn.jsdelivr.net/gh/Cyber-Space-nl/source-icons@v1.0.1/dist/source-icons.js"></script>
 ```
 
 Then add any icon, for example:
@@ -20,7 +20,7 @@ Icons inherit text `color` and `font-size`. Give the surrounding link or control
 
 ## Download and self-host
 
-**[Download Source Icons 1.0.0 (ZIP)](https://github.com/Cyber-Space-nl/source-icons/raw/refs/tags/v1.0.0/dist/source-icons.zip)**
+**[Download Source Icons 1.0.1 (ZIP)](https://github.com/Cyber-Space-nl/source-icons/raw/refs/tags/v1.0.1/dist/source-icons.zip)**
 
 The ZIP contains `source-icons.js`, `source-icons.css`, `source-icons.woff2`, and this explanation. Extract them together. Use `<script defer src="source-icons.js"></script>` or load the CSS directly with `<link rel="stylesheet" href="source-icons.css">`. Both the CSS and font must remain alongside the script.
 
